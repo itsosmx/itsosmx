@@ -1,43 +1,47 @@
-# Hey there, I'm Osama Hussein 👋
+# Osama Hussein
 
-📍 **Egypt**  | 🤖 **Fullstack Software Developer**
+Full-stack software engineer in Egypt and founder of [Devlizer](https://www.devlizer.com). I build SaaS products, Android apps and games, and I handle the whole path: database, API, interface, deployment and store release.
 
+Mostly self-taught, and most of what I know comes from running real products. I work mainly in TypeScript, and many of my products ship in both Arabic and English, with proper right-to-left layouts.
 
-- Full Stack Software Developer focused on building scalable web applications, APIs, and SaaS platforms. 
-- Experienced in delivering freelance and remote projects across modern web and mobile technologies.  
-- Passionate about continuous learning, problem-solving, and building impactful software products.
+[Portfolio](https://osmx.me) · [LinkedIn](https://www.linkedin.com/in/itsosmx) · [Google Play](https://play.google.com/store/apps/dev?id=4686270789646652271)
 
----
+## Web products
 
-## Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,tailwind,ts,aws,cs,css,docker,express,firebase,graphql,html,js,mongodb,nginx" />
-</p>
+- [Menulizer](https://menulizer.com): QR menus and ordering for restaurants and cafes. Dine-in, takeaway, delivery and WhatsApp orders go to one live dashboard. Next.js, Prisma, MongoDB and Supabase Realtime.
+- [RepyAI](https://supportlizer.devlizer.com/): AI support chat for websites. It answers from the company's own content and hands over to a person when needed. RAG, function calling, Socket.IO and MongoDB.
+- [Expenselizer](https://www.expenselizer.com): expense tracking by Telegram message, with a web dashboard for reports. Next.js, Prisma, MongoDB and the Telegram Bot API.
+- [Joblizer](https://joblizer.com): job platform that uses AI to score how well a candidate fits a role. Built partly with AI coding tools.
 
----
+## Mobile apps
 
-## Current Projects
+All on Google Play. My mobile stack is React Native and Expo.
 
-- [Tafawwaq](https://tafawwaq.com/) - Personalized 1-on-1 online tutoring platform with live interactive sessions.
-- [Widget Ease](https://widgetease.com) - AI-powered customer support platform for websites.
-- [Expenselizer](https://www.expenselizer.com) - Expense tracking platform with analytics and financial insights.
-- [Menulizer](http://menulizer.com) - Digital menu generator with online ordering capabilities.
-- [Moltzim](https://www.moltzim.com/) - Freelancing marketplace connecting clients and service providers.
-- [Joblizer](https://joblizer.com/) - AI-powered recruitment platform for smarter job matching between employers and candidates.
-- [Makan Design](https://www.makan.design/) - Portfolio website for an interior design company.
+- [Indexed](https://play.google.com/store/apps/details?id=indexed.osmx.me): to-do list and daily planner with reminders and repeating tasks. No account needed.
+- [Muslim Bank](https://play.google.com/store/apps/details?id=muslimbank.osmx.me): Quran, prayer times and azkar. Free, with no ads.
+- [Ornn](https://play.google.com/store/apps/details?id=ornn.osmx.me): password manager and 2FA codes, stored in an encrypted vault on the phone.
+- [Sett](https://play.google.com/store/apps/details?id=sett.devlizer.com): offline gym log with routines, a rest timer and workout history. Built with Claude Opus.
+- [Zilaro](https://play.google.com/store/apps/details?id=com.devlizer.zilaro): tally counter that resets on a schedule and keeps the history.
 
----
+## Games
 
-## GitHub Activity
+- [Tollwalker](https://play.google.com/store/apps/details?id=com.devlizer.tollwalker): endless 2D roguelike for Android, made with Unity and C#. Every exit offers a gift, and most add a permanent toll that makes the rest of the run harder. Built with Claude Code.
+- [Hayloop](https://store.steampowered.com/app/5502520/Hayloop): farming and ranching sim made with Unity and C#. It's in development and coming to Steam Early Access.
 
-![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=itsosmx&hide_border=true)
+## Client work
 
----
+- [Tafawwaq](https://tafawwaq.com): marketplace for private 1-on-1 tutoring. I was the primary engineer, covering booking, live video, payments and tutor payouts.
+- [Makan Design](https://www.makan.design): interior design and build company. I moved its portfolio site from Webflow to Next.js and built the internal platform for its projects and quotations.
 
-## Connect
+## Open source
 
-[![Portfolio](https://img.shields.io/badge/-osmx.me-FF5722?style=flat-square&logo=hugo&logoColor=white)](https://osmx.me)
-[![LinkedIn](https://img.shields.io/badge/-Osama_Hussein-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsosmx)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/itsosmx)
+- [expenselizer](https://github.com/itsosmx/expenselizer): the full source of the product above, under AGPL-3.0.
+- [work-time-manager](https://github.com/itsosmx/work-time-manager): a local-first Windows timer for people who bill by the hour, built with Tauri and React.
+- [script-runner](https://github.com/itsosmx/script-runner): a VS Code extension that puts a Run button above each script in `package.json`.
 
----
+## Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,graphql,prisma,mongodb,postgres,sqlite,redis,docker,aws,nginx,githubactions,unity,cs&perline=9&theme=light">
+  <img alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, GraphQL, Prisma, MongoDB, PostgreSQL, SQLite, Redis, Docker, AWS, Nginx, GitHub Actions, Unity, C#" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,graphql,prisma,mongodb,postgres,sqlite,redis,docker,aws,nginx,githubactions,unity,cs&perline=9&theme=dark">
+</picture>
