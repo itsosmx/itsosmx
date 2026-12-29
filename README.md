@@ -6,6 +6,11 @@ Mostly self-taught, and most of what I know comes from running real products. I 
 
 [Portfolio](https://osmx.me) · [LinkedIn](https://www.linkedin.com/in/itsosmx) · [Google Play](https://play.google.com/store/apps/dev?id=4686270789646652271)
 
+## Professional experience
+
+- Full-Stack Software Developer at [Makan Design](https://www.makan.design), an interior design and build company. I built the internal platform for its projects and quotations, and moved its portfolio site from Webflow to Next.js.
+- Full-Stack Developer at [Tafawwaq](https://tafawwaq.com), a marketplace for private 1-on-1 tutoring. I was the primary engineer, covering booking, live video, payments and tutor payouts.
+
 ## Web products
 
 - [Menulizer](https://menulizer.com): QR menus and ordering for restaurants and cafes. Dine-in, takeaway, delivery and WhatsApp orders go to one live dashboard. Next.js, Prisma, MongoDB and Supabase Realtime.
@@ -27,11 +32,6 @@ All on Google Play. My mobile stack is React Native and Expo.
 
 - [Tollwalker](https://play.google.com/store/apps/details?id=com.devlizer.tollwalker): endless 2D roguelike for Android, made with Unity and C#. Every exit offers a gift, and most add a permanent toll that makes the rest of the run harder. Built with Claude Code.
 - [Hayloop](https://store.steampowered.com/app/5502520/Hayloop): farming and ranching sim made with Unity and C#. It's in development and coming to Steam Early Access.
-
-## Client work
-
-- [Tafawwaq](https://tafawwaq.com): marketplace for private 1-on-1 tutoring. I was the primary engineer, covering booking, live video, payments and tutor payouts.
-- [Makan Design](https://www.makan.design): interior design and build company. I moved its portfolio site from Webflow to Next.js and built the internal platform for its projects and quotations.
 
 ## Open source
 
